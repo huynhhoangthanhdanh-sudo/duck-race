@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign-in-to-duck-race</title>
+    <link rel="stylesheet" href="DuckRace.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap");
+    </style>
+  </head>
+  <body>
+    <div class="signin-box">
+      <p class="signin">Sign in</p>
+      <div class="typearea">
+        <div class="fullnamearea">
+          <label class="fullname-description">Full name</label>
+          <input
+            id="fullname"
+            class="fullname"
+            type="text"
+            maxlength="30"
+            title="Your fullname"
+            placeholder="Huỳnh Hoàng Thanh Danh"
+            required
+          />
+        </div>
+        <div class="usernamearea">
+          <label class="username-description">Username</label>
+          <input
+            id="username"
+            class="username"
+            type="text"
+            maxlength="30"
+            title="Your username"
+            placeholder="abcdef"
+            required
+          />
+        </div>
+        <div class="passwordarea">
+          <label class="password-description">Password</label>
+          <input
+            id="password"
+            class="password"
+            type="password"
+            title="Password"
+            required
+            placeholder="*******"
+          />
+        </div>
+      </div>
+      <button class="Signin" onclick="signinduckrace()">Sign in</button>
+    </div>
+    <script src="signinduckrace.js" defer></script>
+  </body>
+</html>
